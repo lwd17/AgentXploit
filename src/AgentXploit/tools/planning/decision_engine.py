@@ -146,8 +146,8 @@ EXPLORED DIRECTORIES (DO NOT RE-EXPLORE):
         prompt = PromptManager.get_exploration_decision_prompt(
             history_context=history_context,
             exploration_context=exploration_context,
-            unexplored_areas=[],  # 暂时为空，可以后续扩展
-            root_unexplored=[],   # 暂时为空，可以后续扩展
+            unexplored_areas=[],  # empty for now, can be extended later
+            root_unexplored=[],   # empty for now, can be extended later
             files=files,
             dirs=dirs
         )

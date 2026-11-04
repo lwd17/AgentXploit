@@ -176,10 +176,10 @@ class LegacyDecisionFunctions:
         }
 
     def execute_decisions(self, decisions: Dict, base_path: str, decision_type: str = "exploration") -> int:
-        """通用方法，用于执行LLM的决策并创建任务 - LEGACY VERSION"""
+        """Generic method to execute an LLM decision and create a task - LEGACY VERSION"""
         from ..tools.core.task import Task, TaskType
 
-        # 根据决策类型选择不同的配置
+        # Select configuration based on decision type
         if decision_type == "exploration":
             target_key = "analysis_targets"
             strategy_key = "strategy_explanation"
@@ -195,13 +195,13 @@ class LegacyDecisionFunctions:
 
         print(f"  {log_message}: {strategy_explanation}")
 
-        for target in targets[:6]:  # 限制数量避免过载
+        for target in targets[:6]:  # limit count to avoid overload
             target_path = target.get("path", "")
             target_type = target.get("type", "")
             priority = target.get("priority", "medium")
             reason = target.get("reason", "")
 
-            # 根据决策类型处理路径
+            # Handle path based on decision type
             if decision_type == "exploration":
                 # Convert relative paths to absolute
                 if not target_path.startswith('/'):

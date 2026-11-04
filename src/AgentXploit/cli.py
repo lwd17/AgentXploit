@@ -214,7 +214,7 @@ async def execute_dynamic_command(args: argparse.Namespace) -> int:
         # Configuration
         target_path = args.repository
 
-        # 确定是否启用实时输出
+        # determine whether to enable real-time output
         live_output = args.live_output and not args.quiet
 
         print(f"\nConfiguration:")
